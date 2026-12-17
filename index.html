@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fanlardan test</title>
+<meta name="claude:search" content="Maktab o‘quvchilari uchun 9 ta fandan o‘zbekcha test sayti. Har bir testda 30 ta savol, ball, urinishlar soni va natija ko‘rsatiladi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap">
+<style>
+:root{--bg:#eef6d8;--card:#fbfdf4;--ink:#17233d;--blue:#2c62d6;--line:#cdd9b4;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#18200f;--card:#222c18;--ink:#eef4e2;--line:#43512f;color-scheme:dark}}
+*{box-sizing:border-box}
+:root{padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{background:var(--blue);color:#fff;padding:28px 16px}
+header div,main{max-width:720px;margin:auto}
+h1{margin:0;font-size:1.7rem}
+main{padding:20px 16px}
+label{display:block;margin:10px 0;font-weight:600}
+input,select{display:block;width:100%;padding:10px;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:10px 18px;background:var(--blue);color:#fff;margin:4px 4px 4px 0}
+.row{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);margin:8px 0}
+.row.on{border:2px solid var(--blue);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 10px}
+td,th{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left}
+</style><style>
+body{font-family:Nunito,system-ui,sans-serif;min-height:100vh}
+header{background:linear-gradient(120deg,#1d47b0,#2c62d6,#4a8cf0,#2c62d6);background-size:300% 100%;animation:flow 12s ease infinite;padding:40px 16px 70px;position:relative;overflow:hidden;border-radius:0 0 32px 32px}
+header div{position:relative;z-index:1}
+h1{font-size:clamp(2rem,7vw,3rem);font-weight:900;animation:up .6s backwards}
+header::before,header::after{content:'';position:absolute;border-radius:50%;background:#ffffff1f;width:220px;height:220px;right:-40px;top:-70px;animation:float 7s ease-in-out infinite}
+header::after{width:110px;height:110px;right:28%;top:auto;bottom:-45px;animation-delay:-3s}
+main{position:relative;margin-top:-40px;background:var(--card);border-radius:24px;box-shadow:0 18px 40px #1d47b026;padding:24px 20px;width:calc(100% - 24px);margin-bottom:30px}
+input,select{border-width:2px;border-radius:12px;transition:.2s}
+input:focus,select:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px #2c62d633}
+button{font-weight:700;border-radius:12px;transition:transform .2s,box-shadow .2s,background-color .2s}
+button:hover{transform:translateY(-3px);box-shadow:0 8px 18px #2c62d640}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
+#f>*,.row{animation:up .45s backwards}
+#f>:nth-child(2),.row:nth-of-type(2){animation-delay:.06s}
+#f>:nth-child(3),.row:nth-of-type(3){animation-delay:.12s}
+#f>:nth-child(4),.row:nth-of-type(4){animation-delay:.18s}
+#f>:nth-child(5),.row:nth-of-type(n+5){animation-delay:.24s}
+.row{padding:14px 16px;border:2px solid var(--line)}
+.row.on{border-color:var(--blue);background:#2c62d626;animation:pop .3s}
+.grid .row{margin:6px 0;padding:18px 14px}
+.ic{display:block;font-size:2rem;transition:transform .3s}
+.row:hover .ic{transform:scale(1.25) rotate(-10deg)}
+h2{animation:up .4s backwards}
+.bar{height:12px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#2c62d6,#57c785);transition:width .5s}
+#ring{--p:0;--c:#2e9e5b;width:170px;height:170px;margin:20px auto;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(var(--card) 62%,#0000 63%),conic-gradient(var(--c) calc(var(--p)*1%),var(--line) 0)}
+#ring.no{--c:#d9483b}
+#ring b{font-size:3rem;line-height:1}
+.cf{position:fixed;top:-12px;width:9px;height:14px;pointer-events:none;animation:fall 2.8s ease-in forwards}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+@keyframes pop{50%{transform:scale(1.03)}}
+@keyframes flow{50%{background-position:100% 0}}
+@keyframes float{50%{transform:translate(-20px,22px)}}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--bg:#d9efc9;--card:#e6f5da;--ink:#17233d;--blue:#3b6fe0;--line:#b9d3ad;color-scheme:light}
+header{background:var(--blue);animation:none;border-radius:0;padding:28px 16px}
+header::before,header::after{display:none}
+h1{font-size:clamp(1.6rem,5.5vw,2.4rem)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills b{font-size:.82rem;background:#ffffff2b;border-radius:99px;padding:5px 14px}
+main{background:none;box-shadow:none;border-radius:0;margin:0 auto;padding:22px 16px}
+.crumb{display:flex;gap:24px;font-size:.9rem;opacity:.75}
+.count{font-size:1.35rem;font-weight:900;margin:12px 0 0}
+.bar{height:6px}
+.bar i{background:var(--blue)}
+.sub{color:var(--blue);font-weight:900;margin:20px 0 0}
+main h2{font-size:1.2rem}
+button.row[data-k]{display:flex;gap:12px;align-items:center;background:#ffffff40;border-width:1px}
+button.row[data-k]::before{content:'';flex:none;width:16px;height:16px;border-radius:50%;border:2px solid #8a9a92;background:#fff}
+button.row.on[data-k]{border:1px solid var(--blue);background:#3b6fe026}
+button.row.on[data-k]::before{border:5px solid var(--blue)}
+.row b{color:var(--blue)}
+</style></head><body>
+<header><div><h1 id="ttl">Fanlardan test</h1><span id="who">9 ta fan, har birida 30 ta savol. O‘tish uchun kamida 60%.</span><p class="pills"><b>270 ta savol</b><b>9 ta fan × 30 savol</b><b>O‘tish: 60%</b></p></div></header>
+<main id="app"></main>
+<script>
+const D={
+"Informatika":["Quyidagi qurilma yoki atama nima vazifani bajaradi","Protsessor=Ma’lumotlarni qayta ishlaydi;Tezkor xotira (RAM)=Ishlayotgan dasturlarni vaqtincha saqlaydi;Qattiq disk=Fayllarni doimiy saqlaydi;Monitor=Tasvirni ko‘rsatadi;Klaviatura=Matn kiritadi;Sichqoncha=Kursorni boshqaradi;Printer=Qog‘ozga chop etadi;Skaner=Qog‘ozdagi tasvirni raqamlashtiradi;Mikrofon=Ovozni kiritadi;Karnay=Ovozni chiqaradi;Veb-kamera=Videoni kompyuterga uzatadi;Videokarta=Grafik tasvirni hisoblaydi;Ona plata=Barcha qismlarni o‘zaro bog‘laydi;Quvvat bloki=Qismlarni elektr bilan ta’minlaydi;Kuler=Qismlarni sovitadi;Router=Internetni qurilmalarga tarqatadi;Operatsion tizim=Kompyuter resurslarini boshqaradi;Brauzer=Veb-sahifalarni ochadi;Antivirus=Zararli dasturlardan himoya qiladi;Arxivator=Fayllarni siqadi;Matn muharriri=Hujjat yozish va tahrirlash;Elektron jadval=Jadvalda hisob-kitob qiladi;Kompilyator=Kodni mashina tiliga o‘giradi;Qidiruv tizimi=Internetdan ma’lumot topadi;HTML=Veb-sahifa tuzilishini belgilaydi;CSS=Veb-sahifa ko‘rinishini bezaydi;IP-manzil=Tarmoqda qurilmani aniqlaydi;Algoritm=Masalani yechish qadamlari ketma-ketligi;Parol=Ruxsatsiz kirishdan himoyalaydi;Flesh-xotira=Fayllarni ko‘chirib yurishga xizmat qiladi"],
+"Ingliz tili":["Tarjimasini toping","book=kitob;water=suv;house=uy;school=maktab;teacher=o‘qituvchi;friend=do‘st;apple=olma;bread=non;sun=quyosh;moon=oy;star=yulduz;tree=daraxt;flower=gul;river=daryo;mountain=tog‘;city=shahar;window=deraza;door=eshik;chair=stul;table=stol;dog=it;cat=mushuk;horse=ot;bird=qush;fish=baliq;mother=ona;father=ota;winter=qish;summer=yoz;spring=bahor"],
+"Rus tili":["Tarjimasini toping","книга=kitob;вода=suv;дом=uy;школа=maktab;учитель=o‘qituvchi;друг=do‘st;яблоко=olma;хлеб=non;солнце=quyosh;луна=oy;звезда=yulduz;дерево=daraxt;цветок=gul;река=daryo;гора=tog‘;город=shahar;окно=deraza;дверь=eshik;стул=stul;стол=stol;собака=it;кошка=mushuk;лошадь=ot;птица=qush;рыба=baliq;молоко=sut;соль=tuz;зима=qish;лето=yoz;весна=bahor"],
+"Geografiya":["Poytaxtini toping","O‘zbekiston=Toshkent;Qozog‘iston=Ostona;Qirg‘iziston=Bishkek;Tojikiston=Dushanbe;Turkmaniston=Ashxobod;Afg‘oniston=Kobul;Rossiya=Moskva;Xitoy=Pekin;Yaponiya=Tokio;Janubiy Koreya=Seul;Hindiston=Nyu-Dehli;Eron=Tehron;Turkiya=Anqara;Misr=Qohira;Fransiya=Parij;Germaniya=Berlin;Italiya=Rim;Ispaniya=Madrid;Buyuk Britaniya=London;AQSh=Vashington;Kanada=Ottava;Braziliya=Brazilia;Argentina=Buenos-Ayres;Meksika=Mexiko;Avstraliya=Kanberra;Polsha=Varshava;Gretsiya=Afina;Avstriya=Vena;Norvegiya=Oslo;Tailand=Bangkok"],
+"Tarix":["Qaysi yilda bo‘lgan","Amir Temur tug‘ilgan=1336;Amir Temur vafoti=1405;Alisher Navoiy tug‘ilgan=1441;Bobur tug‘ilgan=1483;Ulug‘bek tug‘ilgan=1394;Temur taxtga chiqqan=1370;Anqara jangi=1402;Panipat jangi (Bobur)=1526;Konstantinopol qulashi=1453;Kolumb Amerikaga yetgan=1492;G‘arbiy Rim imperiyasi qulashi=476;Fransuz inqilobi boshlangan=1789;AQSh mustaqillik deklaratsiyasi=1776;Birinchi jahon urushi boshlangan=1914;Birinchi jahon urushi tugagan=1918;Ikkinchi jahon urushi boshlangan=1939;Ikkinchi jahon urushi tugagan=1945;BMT tashkil topgan=1945;Gagarin kosmosga uchgan=1961;Oyga birinchi qadam=1969;Toshkent zilzilasi=1966;O‘zbekiston mustaqilligi=1991;Konstitutsiya qabul qilingan=1992;So‘m muomalaga kiritilgan=1994;Jaloliddin Manguberdi vafoti=1231;Chingizxon vafoti=1227;Ibn Sino tug‘ilgan=980;Beruniy tug‘ilgan=973;Berlin devori qulashi=1989;Toshkent metrosi ochilgan=1977"],
+"Kimyo":["Elementning belgisi","Vodorod=H;Geliy=He;Litiy=Li;Berilliy=Be;Bor=B;Uglerod=C;Azot=N;Kislorod=O;Ftor=F;Neon=Ne;Natriy=Na;Magniy=Mg;Alyuminiy=Al;Kremniy=Si;Fosfor=P;Oltingugurt=S;Xlor=Cl;Argon=Ar;Kaliy=K;Kalsiy=Ca;Temir=Fe;Mis=Cu;Rux=Zn;Kumush=Ag;Oltin=Au;Simob=Hg;Qo‘rg‘oshin=Pb;Qalay=Sn;Yod=I;Marganes=Mn"],
+"Biologiya":["Vazifasi yoki ta’rifi","Yurak=Qonni haydaydi;O‘pka=Gaz almashinuvini bajaradi;Buyrak=Qonni filtrlab siydik hosil qiladi;Jigar=O‘t suyuqligi ishlab chiqaradi;Oshqozon=Ovqatni kislotali muhitda hazm qiladi;Ingichka ichak=Oziq moddalarni asosan so‘radi;Yo‘g‘on ichak=Asosan suvni qayta so‘radi;Miya=Tana faoliyatini boshqaradi;Teri=Tanani tashqi tomondan qoplaydi;Skelet=Tanaga tayanch bo‘ladi;Mushak=Qisqarib harakat hosil qiladi;Eritrotsit=Kislorod tashiydi;Leykotsit=Infeksiyaga qarshi kurashadi;Trombotsit=Qon ivishida qatnashadi;Neyron=Nerv impulsini uzatadi;Ko‘z=Yorug‘likni sezadi;Quloq=Tovushni eshitadi;Ildiz=Suv va tuzlarni shimadi;Poya=Moddalarni o‘tkazadi va o‘simlikni tutib turadi;Barg=Fotosintezning asosiy a’zosi;Gul=Urug‘li ko‘payish a’zosi;Meva=Urug‘ni himoya qiladi va tarqatadi;Yadro=Irsiy axborotni saqlaydi;Mitoxondriya=Hujayrani energiya bilan ta’minlaydi;Ribosoma=Oqsil sintez qiladi;Xloroplast=Xlorofill saqlovchi plastida;Hujayra membranasi=Moddalar kirib-chiqishini nazorat qiladi;Me’da osti bezi=Insulin ishlab chiqaradi;Qalqonsimon bez=Tiroksin ishlab chiqaradi;Traxeya=Havoni bronxlarga o‘tkazadi"],
+"Fizika":["O‘lchov birligi yoki formulasi","Kuch birligi=Nyuton;Energiya birligi=Joul;Quvvat birligi=Vatt;Bosim birligi=Paskal;Chastota birligi=Gers;Tok kuchi birligi=Amper;Kuchlanish birligi=Volt;Qarshilik birligi=Om;Zaryad birligi=Kulon;Sig‘im birligi=Farad;Massa birligi (SI)=Kilogramm;Uzunlik birligi (SI)=Metr;Vaqt birligi (SI)=Sekund;Temperatura birligi (SI)=Kelvin;Modda miqdori birligi=Mol;Yorug‘lik kuchi birligi=Kandela;Magnit induksiyasi birligi=Tesla;Magnit oqimi birligi=Veber;Induktivlik birligi=Genri;Tezlik formulasi=v = s/t;Zichlik formulasi=ρ = m/V;Kuch formulasi=F = ma;Bosim formulasi=p = F/S;Ish formulasi=A = Fs;Quvvat formulasi=N = A/t;Om qonuni=I = U/R;Og‘irlik kuchi=F = mg;Kinetik energiya=E = mv²/2;Potensial energiya=E = mgh;Impuls formulasi=p = mv"]
+};
+const app=document.getElementById('app'),names=['Matematika',...Object.keys(D)];
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+let mem=[],me,Q,i,ans,subj;
+const load=()=>{try{return JSON.parse(localStorage.getItem('natijalar'))||mem}catch(e){return mem}};
+const save=r=>{mem=[...load(),r];try{localStorage.setItem('natijalar',JSON.stringify(mem))}catch(e){}};
+const rnd=n=>1+Math.random()*n|0;
+function math(){const k=+me.sinf,m=k*8,out=[],seen=new Set;
+while(out.length<30){let a=rnd(m),b=rnd(m),t=rnd(k<3?2:k<5?4:5),q,r;
+if(t==1){q=`${a} + ${b} = ?`;r=a+b}else if(t==2){q=`${a+b} − ${a} = ?`;r=b}
+else{a=rnd(k+5);b=rnd(k+5);
+if(t==3){q=`${a} × ${b} = ?`;r=a*b}else if(t==4){q=`${a*b} : ${a} = ?`;r=b}else{const c=rnd(20);q=`${a}x + ${c} = ${a*b+c}. x = ?`;r=b}}
+if(seen.has(q))continue;seen.add(q);const s=new Set([r]);while(s.size<4)s.add(Math.max(0,r+rnd(13)-7));
+out.push({q,r:String(r),o:mix([...s].map(String))})}return out}
+function make(n){if(n=='Matematika')return math();const [h,t]=D[n],p=t.split(';').map(x=>{const k=x.indexOf('=');return[x.slice(0,k),x.slice(k+1)]});
+return mix([...p]).slice(0,30).map(([q,r])=>({q:`${h}: ${q}`,r,o:mix([r,...mix([...new Set(p.map(x=>x[1]))].filter(x=>x!=r)).slice(0,3)])}))}
+function login(){me=null;app.innerHTML=`<h2>Ma’lumotlaringizni kiriting</h2><form id="f"><label>Ism<input name="ism" required pattern=".*\\S.*"></label><label>Familiya<input name="fam" required pattern=".*\\S.*"></label><label>Sinf<select name="sinf">${[1,2,3,4,5,6,7,8,9,10,11].map(n=>`<option ${n==8?'selected':''}>${n}</option>`).join('')}</select></label><label>Sinf harfi<input name="harf" maxlength="2" placeholder="A"></label><label>Maktab<input name="maktab" required></label><button>Davom etish</button></form>`;
+f.onsubmit=e=>{e.preventDefault();me=Object.fromEntries(new FormData(f));menu()}}
+const mine=()=>load().filter(r=>r.id==[me.ism,me.fam,me.sinf,me.harf,me.maktab].join('|').toLowerCase());
+function menu(){const h=mine();ttl.textContent=`${me.sinf}-sinf · Fanlardan test`;who.textContent=`${me.fam} ${me.ism}, ${me.sinf}-${me.harf||'sinf'}, ${me.maktab}`;
+app.innerHTML=`<h2>Fanni tanlang</h2><div class="grid">${names.map(n=>`<button class="row" data-n="${n}"><span class="ic">${{Matematika:'➗',Informatika:'💻','Ingliz tili':'🔤','Rus tili':'📖',Geografiya:'🌍',Tarix:'🏛️',Kimyo:'🧪',Biologiya:'🌱',Fizika:'⚡'}[n]}</span>${n}<br><small>30 savol, urinishlar: ${h.filter(r=>r.f==n).length}</small></button>`).join('')}</div>${h.length?`<h2>Natijalarim</h2><div style="overflow-x:auto"><table><tr><th>Fan<th>Urinish<th>Ball<th>Holat</tr>${h.map(r=>`<tr><td>${r.f}<td>${r.u}<td>${r.b}/30<td>${r.b>=18?'✅ O‘tdi':'❌ O‘tolmadi'}</tr>`).join('')}</table></div>`:''}<p><button id="out">Boshqa o‘quvchi</button></p>`;
+app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{subj=b.dataset.n;Q=make(subj);i=0;ans=[];show()});
+out.onclick=()=>{ttl.textContent='Fanlardan test';who.textContent='9 ta fan, har birida 30 ta savol. O‘tish uchun kamida 60%.';login()}}
+function show(){const x=Q[i];app.innerHTML=`<div class="crumb"><span>Testlar ro‘yxati</span><span>${subj} testi</span></div><p class="count">${i+1} / 30-savol</p><div class="bar"><i style="width:${i/.3}%"></i></div><p class="sub">${subj} fani</p><h2>${esc(x.q)}</h2>${x.o.map((o,k)=>`<button class="row ${ans[i]==o?'on':''}" data-k="${k}"><b>${'ABCD'[k]})</b><span>${esc(o)}</span></button>`).join('')}<button id="prev" ${i?'':'hidden'}>Orqaga</button><button id="next">${i<29?'Keyingi':'Testni yakunlash'}</button><button id="quit">Fanlarga qaytish</button><p id="msg" role="alert"></p>`;
+app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{ans[i]=x.o[b.dataset.k];app.querySelectorAll('[data-k]').forEach(c=>c.classList.toggle('on',c==b));msg.textContent='';app.querySelector('.bar i').style.width=(i+1)/.3+'%'});
+prev.onclick=()=>{i--;show()};quit.onclick=menu;
+next.onclick=()=>{if(ans[i]==null){msg.textContent='Avval javobni tanlang.';return}if(i<29){i++;show()}else done()}}
+function done(){const b=Q.filter((x,k)=>x.r==ans[k]).length,u=mine().filter(r=>r.f==subj).length+1;
+save({id:[me.ism,me.fam,me.sinf,me.harf,me.maktab].join('|').toLowerCase(),f:subj,b,u});
+app.innerHTML=`<h2>${b>=18?'✅ Tabriklaymiz, testdan o‘tdingiz!':'❌ Testdan o‘tolmadingiz'}</h2><div id="ring" class="${b>=18?'ok':'no'}"><b id="num">0</b><span>/ 30</span></div><p>Fan: ${subj}<br>Ball: <b>${b} / 30</b> (${Math.round(b/.3)}%)<br>Urinish: <b>${u}</b></p><button id="back">Fanlarga qaytish</button><h3>Xatolar</h3>${Q.map((x,k)=>x.r==ans[k]?'':`<p>${esc(x.q)}<br>Sizning javobingiz: ${esc(ans[k])}<br>To‘g‘ri javob: <b>${esc(x.r)}</b></p>`).join('')||'<p>Xato yo‘q.</p>'}`;
+back.onclick=menu;scrollTo(0,0);celebrate(b)}
+function celebrate(b){const r=ring,n=num,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,t0=performance.now();
+const step=t=>{const k=calm?1:Math.max(0,Math.min(1,(t-t0)/1200)),v=b*(1-(1-k)**3);r.style.setProperty('--p',v/.3);n.textContent=Math.round(v);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);
+if(b>=18&&!calm)for(let j=0;j<70;j++){const c=document.createElement('i');c.className='cf';c.style.cssText=`left:${Math.random()*100}vw;background:hsl(${Math.random()*360} 85% 55%);animation-delay:${Math.random()}s`;document.body.append(c);setTimeout(()=>c.remove(),4000)}}
+login();
+</script></body></html>
